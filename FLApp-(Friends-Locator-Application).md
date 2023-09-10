@@ -1,5 +1,3 @@
-# **FLApp (Friends Locator Application)**
-
 Web-приложение для поиска друзей на карте
 ## Описание проекта
 
