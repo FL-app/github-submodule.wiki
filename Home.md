@@ -20,6 +20,6 @@ Web-приложение для поиска друзей на карте
 ### Технические детали проекта: 
 **PM:** работа по Scrum  
 **UI/UX:** Figma  
-**Frontend:** React, карта React Leaflet  
-**Backend:** DRF  
+**Frontend:** React, карта React Leaflet, JavaScript (запланирован перенос на TypeScript), Redux, Redux-toolkit, Redux-thunk, Webpack  
+**Backend:** Python 3.11, Django 4.1, Djangorestframework 3.14, Python-dotenv 0.21.1, Django-filter 22.1, PostgreSQL 13.0, Docker  
 **QA:** Postman, Swagger, DevTools  
